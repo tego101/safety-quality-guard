@@ -1,0 +1,14 @@
+{
+  "name": "safety-quality-guard",
+  "displayName": "Safety & Quality Guard",
+  "version": "1.0.0",
+  "description": "Local secret scanning and confirmation for dangerous commands. Official Claude Code hooks and skills only. No network calls.",
+  "author": {
+    "name": "tego101"
+  },
+  "license": "MIT",
+  "keywords": ["safety", "secrets", "hooks", "guard"],
+  "network": {
+    "hosts": []
+  }
+}

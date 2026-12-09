@@ -1,0 +1,7 @@
+{
+  "preset": "solo",
+  "audit": {
+    "enabled": true,
+    "path": ".safety-guard/audit.jsonl"
+  }
+}

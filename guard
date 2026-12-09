@@ -1,0 +1,5 @@
+#!/bin/sh
+# Buyer entry point: ./guard report | ./guard install-hook
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname "$0")" && pwd)
+exec node "$ROOT/plugin/scripts/cli.js" "$@"

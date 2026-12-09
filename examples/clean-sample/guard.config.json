@@ -1,0 +1,9 @@
+{
+  "preset": "solo",
+  "audit": {
+    "enabled": false
+  },
+  "done": {
+    "testCommand": "node --test"
+  }
+}

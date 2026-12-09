@@ -1,0 +1,16 @@
+{
+  "name": "safety-quality-guard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Safety & Quality Guard — a local Claude Code plugin for secret scanning and dangerous-command checks.",
+  "license": "MIT",
+  "author": "tego101",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.js",
+    "demo": "node examples/demo.js",
+    "pack": "sh scripts/pack.sh"
+  }
+}

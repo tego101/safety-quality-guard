@@ -1,0 +1,46 @@
+{
+  "description": "Safety & Quality Guard. Scans prompts and tool input locally. Does not call the network or bypass Claude Code limits.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guard.js"],
+            "timeout": 20,
+            "statusMessage": "Checking the prompt for secrets",
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guard.js"],
+            "timeout": 20,
+            "statusMessage": "Safety & Quality Guard",
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guard.js"],
+            "timeout": 20,
+            "statusMessage": "Recording the guard decision"
+          }
+        ]
+      }
+    ]
+  }
+}

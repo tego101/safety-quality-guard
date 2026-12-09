@@ -1,0 +1,21 @@
+{
+  "name": "tego101-guard",
+  "description": "Safety & Quality Guard, a local Claude Code hooks pack by tego101.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "tego101"
+  },
+  "plugins": [
+    {
+      "name": "safety-quality-guard",
+      "source": "./plugin",
+      "description": "Block or redact secrets, and confirm dangerous shell commands, using official hooks and a /done skill.",
+      "version": "1.0.0",
+      "author": {
+        "name": "tego101"
+      },
+      "license": "MIT",
+      "keywords": ["safety", "secrets", "hooks", "guard"]
+    }
+  ]
+}
